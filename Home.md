@@ -17,5 +17,5 @@
     * [NoSQL](https://github.com/blahami2/routing-sql/wiki/NoSQL)
         * [Sparksee (DEX)](https://github.com/blahami2/routing-sql/wiki/NoSQL#sparksee-dex)
 * [SQL](https://github.com/blahami2/routing-sql/wiki/SQL)
-        * [Tips and tricks](https://github.com/blahami2/routing-sql/wiki/SQL#tips-and-tricks)
-        * [Examples](https://github.com/blahami2/routing-sql/wiki/SQL#examples)
+    * [Tips and tricks](https://github.com/blahami2/routing-sql/wiki/SQL#tips-and-tricks)
+    * [Examples](https://github.com/blahami2/routing-sql/wiki/SQL#examples)
