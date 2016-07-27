@@ -79,9 +79,6 @@ END $$;
             * Turn off Control Panels -> Programs and Features -> Turn Windows Features on and off -> Print and Document Services -> Windows Fax and Scan
         * `mklink /J C:\Users\%username%\AppData\Local\Temp D:\Temp`
 
-# Notes
-* Auto-increment index [http://dba.stackexchange.com/questions/1281/how-do-i-specify-that-a-column-should-be-auto-incremented-in-pgadmin ](http://dba.stackexchange.com/questions/1281/how-do-i-specify-that-a-column-should-be-auto-incremented-in-pgadmin )
-
 # Features
 ## Hstore
 * [http://stormatics.com/howto-handle-key-value-data-in-postgresql-the-hstore-contrib/ ](http://stormatics.com/howto-handle-key-value-data-in-postgresql-the-hstore-contrib/ )
@@ -92,6 +89,9 @@ END $$;
 * Contains (`ARR1.contains(ARR2)`)
     * `ARR1 @> ARR2`
     * Arrays only (both)
+
+# Notes
+* Auto-increment index [http://dba.stackexchange.com/questions/1281/how-do-i-specify-that-a-column-should-be-auto-incremented-in-pgadmin ](http://dba.stackexchange.com/questions/1281/how-do-i-specify-that-a-column-should-be-auto-incremented-in-pgadmin )
 
 # PostGIS expansion
 ## Description
