@@ -16,3 +16,4 @@
 * [SQL](https://github.com/blahami2/routing-sql/wiki/SQL)
     * [Tips and tricks](https://github.com/blahami2/routing-sql/wiki/SQL#tips-and-tricks)
     * [Examples](https://github.com/blahami2/routing-sql/wiki/SQL#examples)
+* [FAQ](https://github.com/blahami2/routing-sql/wiki/FAQ)
