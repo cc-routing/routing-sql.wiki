@@ -1,3 +1,14 @@
+* [Why PostgreSQL](https://github.com/blahami2/routing-sql/wiki/FAQ#why-postgresql)
+* [Why SQLite?](https://github.com/blahami2/routing-sql/wiki/FAQ#why-sqlite)
+* [Why two database engines?](https://github.com/blahami2/routing-sql/wiki/FAQ#why-two-db-engines)
+* [How to import OSM data into PostgreSQL](https://github.com/blahami2/routing-sql/wiki/FAQ#how-to-import-osm-data-into-postgresql)
+* [What does the PostgreSQL database contain after the osmosis import?](https://github.com/blahami2/routing-sql/wiki/FAQ#what-does-the-postgresql-database-contain-after-the-osmosis-import)
+* [How to filter/process the data?](https://github.com/blahami2/routing-sql/wiki/FAQ#how-to-filterprocess-the-data)
+* [How to move data from PostgreSQL to SQLite?](https://github.com/blahami2/routing-sql/wiki/FAQ#how-to-move-data-from-postgresql-to-sqlite)
+* [How to create an SQLite file for the application to use?](https://github.com/blahami2/routing-sql/wiki/FAQ#how-to-create-an-sqlite-file-for-the-application-to-use)
+* [Are there any tools for the database management?](https://github.com/blahami2/routing-sql/wiki/FAQ#are-there-any-tools-for-the-database-management)
+* [How to modify SQLite database for Contraction Hierarchies algorithm?](https://github.com/blahami2/routing-sql/wiki/FAQ#how-to-modify-sqlite-database-for-contraction-hierarchies-algorithm)
+
 # Why PostgreSQL?
 * Free
 * GIS support (via [PostGIS](http://postgis.net/install/))
